@@ -32,6 +32,11 @@ function App() {
           <Route path="/" Component={Home} exact/>
           <Route path="/add-student" Component={AddStudent}/>
           <Route path="/view-student" Component={AllStudent}/>
+          <Route path="/add-course/:id" element={<AddStudent />} />
+
+
+        
+
           </Routes>
           </Col>
         </Row>

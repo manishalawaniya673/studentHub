@@ -43,7 +43,7 @@ const AllStudent = ()=>{
     const [details,setDetails]=useState([])
 
     const removeStudentById = (id)=>{
-        setCourses(details.filter((c)=>c.id != id));
+        setDetails(details.filter((c)=>c.id != id));
     }
     return(
         <div>
